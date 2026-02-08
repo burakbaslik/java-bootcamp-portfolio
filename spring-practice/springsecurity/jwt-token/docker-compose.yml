@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  db:
+    image: mysql
+    restart: always
+    container_name: burakbaslik_db
+    environment:
+      MYSQL_ROOT_PASSWORD: burakbaslikroot
+      MYSQL_DATABASE: burakbaslik-db
+      MYSQL_USER: burakbaslik
+      MYSQL_PASWORD: 1234
+    ports:
+      - '3306:3306'
